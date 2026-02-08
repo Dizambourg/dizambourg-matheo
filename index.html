@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matheo Dizambourg - Concepteur Mécanique</title>
+    <meta name="description" content="Portfolio professionnel de Matheo Dizambourg, Concepteur Mécanique en alternance chez Lacornue">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="#home">Mathéo Dizambourg</a>
+            </div>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Accueil</a></li>
+                <li><a href="#projects" class="nav-link">Réalisations</a></li>
+                <li><a href="#journey" class="nav-link">Parcours</a></li>
+                <li><a href="#skills" class="nav-link">Compétences</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#loisirs" class="nav-link">Loisirs</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section - Style Sacha -->
+    <section id="home" class="hero hero-sacha">
+        <div class="container">
+            <!-- Logos Header -->
+            <div class="hero-logos" data-animate="fade-down">
+                <img src="images/logo-lacornue.png" alt="La Cornue" class="logo-lacornue">
+                <img src="images/logo-iut.png" alt="IUT de Mantes - UVSQ" class="logo-iut">
+            </div>
+
+            <div class="hero-content-sacha">
+                <div class="hero-left" data-animate="fade-right">
+                    <p class="hero-greeting">Bonjour, je suis</p>
+                    <h1 class="hero-name">Matheo DIZAMBOURG</h1>
+                    <h2 class="hero-title">Concepteur Mécanique</h2>
+                    <p class="hero-subtitle-sacha">Alternant Lacornue | Spécialiste CAO & Dessinateur Projeteur</p>
+                    
+                    <div class="hero-description-box">
+                        <p>
+                            <strong>Passionné par l'ingénierie mécanique et le design industriel</strong>, je travaille au sein du <strong>bureau d'études de Lacornue</strong>, manufacture française de pianos de cuisson d'exception. Au cœur de l'innovation, je participe à la <strong>création de nouveaux produits</strong> : de la conception initiale au prototypage, en passant par la modélisation 3D et les études de faisabilité technique pour donner vie à des équipements culinaires haut de gamme.
+                        </p>
+                    </div>
+
+                    <div class="hero-stats-sacha">
+                        <div class="stat-box">
+                            <span class="stat-value" data-target="2">0</span><span class="stat-plus">+</span>
+                            <p class="stat-label">Ans d'expérience</p>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-value" data-target="3">0</span><span class="stat-plus">+</span>
+                            <p class="stat-label">Projets réalisés</p>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-value" data-target="3">0</span>
+                            <p class="stat-label">Logiciels CAO maîtrisés</p>
+                        </div>
+                    </div>
+
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn-sacha btn-primary-sacha">Voir mes projets</a>
+                        <a href="#contact" class="btn-sacha btn-secondary-sacha">Me contacter</a>
+                        <a href="CV_Dizambourg_Matheo.pdf" download class="btn-sacha btn-outline-sacha">
+                            <i class="fas fa-download"></i> Télécharger CV
+                        </a>
+                    </div>
+
+                    <div class="hero-social">
+                        <a href="mailto:matheo.dizambourg@icloud.com" class="social-icon" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                        <a href="tel:+33652723179" class="social-icon" aria-label="Téléphone">
+                            <i class="fas fa-phone"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/math%C3%A9o-dizambourg-04424b2b0/" target="_blank" class="social-icon" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://github.com/matheo-dizambourg" target="_blank" class="social-icon" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero-right" data-animate="fade-left">
+                    <div class="hero-images-grid">
+                        <div class="hero-main-image">
+                            <img src="images/photo-professionnelle.jpg" alt="Matheo Dizambourg">
+                        </div>
+                        <div class="hero-project-image">
+                            <img src="images/piano-lacornue.jpg" alt="Piano de cuisson La Cornue de luxe">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="scroll-indicator" data-animate="fade-up">
+                <a href="#projects">
+                    <i class="fas fa-chevron-down"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <h2>Réalisations</h2>
+            </div>
+
+            <div class="projects-grid">
+                <!-- GOUPIL 4000 -->
+                <div class="project-card" data-animate="fade-up">
+                    <div class="project-badge badge-featured">Projet phare</div>
+                    <div class="project-media-container">
+                        <div class="project-media project-media-single">
+                            <div class="media-item">
+                                <img src="images/goupil-4000.jpg" alt="GOUPIL 4000 - CNC 4 axes">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>GOUPIL 4000 - CNC Avancée</h3>
+                        <ul class="project-description">
+                            <li><i class="fas fa-search"></i> <strong>Broche haute performance</strong> : Conçue sur mesure</li>
+                            <li><i class="fas fa-bolt"></i> <strong>Logiciel de pilotage</strong> : Software dédié</li>
+                            <li><i class="fas fa-bullseye"></i> <strong>Machine surpassant</strong> la précédente itération</li>
+                            <li><i class="fas fa-lightbulb"></i> <strong>Objectif</strong> : 5/100e de précision, usinage de l'acier</li>
+                        </ul>
+                        <div class="project-tags">
+                            <span class="tag">CNC 4 axes</span>
+                            <span class="tag">OpenCV</span>
+                            <span class="tag">Vision</span>
+                            <span class="tag">Arduino</span>
+                            <span class="tag">Automatisation</span>
+                        </div>
+                        <a href="https://sacharuffino-hue.github.io/Goupil-4000/index.html" target="_blank" class="btn-project-details">
+                            <i class="fas fa-arrow-right"></i> Voir le projet
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Robot Marcheur -->
+                <div class="project-card" data-animate="fade-up" data-delay="100">
+                    <div class="project-badge badge-contest">Concours National</div>
+                    <div class="project-media-container">
+                        <div class="project-media">
+                            <div class="media-item">
+                                <img src="images/robot-marcheur.jpg" alt="Robot Marcheur Fourcade">
+                            </div>
+                            <div class="media-item">
+                                <video controls preload="auto" playsinline webkit-playsinline class="project-video">
+                                    <source src="videos/robot-marcheur.mp4" type="video/mp4">
+                                    <source src="videos/robot-marcheur.mp4" type="video/quicktime">
+                                    Votre navigateur ne supporte pas la lecture de vidéos.
+                                </video>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Robot Marcheur Fourcade</h3>
+                        <ul class="project-description">
+                            <li><i class="fas fa-search"></i> <strong>Locomotion mécanique</strong> + tir directionnel</li>
+                            <li><i class="fas fa-bolt"></i> <strong>Pilotage RC</strong> via Arduino</li>
+                            <li><i class="fas fa-bullseye"></i> <strong>Projet d'équipe</strong> présenté au concours IUT GMP !</li>
+                        </ul>
+                        <div class="project-tags">
+                            <span class="tag">Robotique</span>
+                            <span class="tag">Arduino</span>
+                            <span class="tag">Mécanique</span>
+                            <span class="tag">CAO</span>
+                            <span class="tag">Concours</span>
+                        </div>
+                        <a href="#" class="btn-project-details" data-project="robot-marcheur">
+                            <i class="fas fa-arrow-right"></i> Voir le projet
+                        </a>
+                    </div>
+                </div>
+
+                <!-- GOUPIL 3000 -->
+                <div class="project-card" data-animate="fade-up" data-delay="200">
+                    <div class="project-badge badge-completed">Terminé</div>
+                    <div class="project-media-container">
+                        <div class="project-media">
+                            <div class="media-item">
+                                <img src="images/goupil-3000.jpg" alt="GOUPIL 3000 - Photo d'équipe">
+                            </div>
+                            <div class="media-item">
+                                <video controls preload="auto" playsinline webkit-playsinline class="project-video">
+                                    <source src="videos/goupil-3000.mp4" type="video/mp4">
+                                    <source src="videos/goupil-3000.mp4" type="video/quicktime">
+                                    Votre navigateur ne supporte pas la lecture de vidéos.
+                                </video>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>GOUPIL 3000</h3>
+                        <ul class="project-description">
+                            <li><i class="fas fa-search"></i> <strong>Validation des calculs</strong> : Permet de valider le cas de charges (usinage du bois)</li>
+                            <li><i class="fas fa-bolt"></i> <strong>Itération rapide</strong> : Cette version sert de prototype avant la V4</li>
+                        </ul>
+                        <div class="project-tags">
+                            <span class="tag">CNC 3 axes</span>
+                            <span class="tag">Prototype</span>
+                            <span class="tag">Usinage</span>
+                            <span class="tag">Arduino</span>
+                            <span class="tag">Tests</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Journey Section -->
+    <section id="journey" class="section journey">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <h2>Parcours</h2>
+            </div>
+
+            <div class="journey-grid">
+                <div class="journey-column" data-animate="fade-right">
+                    <h3 class="journey-title"><i class="fas fa-graduation-cap"></i> Formation</h3>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-badge">2023 - 2026</div>
+                        <div class="timeline-content">
+                            <h4>BUT Génie Mécanique et Productique</h4>
+                            <p class="location">IUT de Mantes en Yvelines</p>
+                            <p>Formation en alternance axée sur la conception mécanique, la productique et les méthodes industrielles.</p>
+                            <ul>
+                                <li>CAO avancée (CATIA V5, 3DEXPERIENCE)</li>
+                                <li>Calculs de structures (RDM, FEM)</li>
+                                <li>Méthodes et productique</li>
+                                <li>Gestion de projet</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-badge">2021 - 2023</div>
+                        <div class="timeline-content">
+                            <h4>Baccalauréat STI2D</h4>
+                            <p class="location">Lycée Charles de Gaulle, Poissy</p>
+                            <p>Spécialités Sciences et Technologies de l'Industrie et du Développement Durable - Mention Assez Bien obtenue</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="journey-column" data-animate="fade-left">
+                    <h3 class="journey-title"><i class="fas fa-briefcase"></i> Expérience</h3>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-badge">2024 - Aujourd'hui</div>
+                        <div class="timeline-content">
+                            <h4>Concepteur Mécanique (Alternance)</h4>
+                            <p class="location">Lacornue</p>
+                            <p>Conception et développement de pianos de cuisson haut de gamme.</p>
+                            <ul>
+                                <li>Modélisation 3D et assemblages complexes</li>
+                                <li>Conception de pièces mécaniques sur mesure</li>
+                                <li>Calculs de structures et dimensionnement</li>
+                                <li>Cotation fonctionnelle et GD&T</li>
+                            </ul>
+                            <div class="tech-badges">
+                                <span class="tech-badge">CATIA V5</span>
+                                <span class="tech-badge">3DEXPERIENCE</span>
+                                <span class="tech-badge">SAP</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section - Style Sacha avec 4 Compétences -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <h2>Compétences Clés</h2>
+            </div>
+
+            <div class="skills-grid-sacha">
+                <!-- CAO -->
+                <div class="skill-card-sacha" data-animate="fade-up">
+                    <div class="skill-icon-sacha">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <h3>CAO</h3>
+                    <p class="skill-subtitle">CATIA V5 • 3DEXPERIENCE • SolidWorks</p>
+                    
+                    <div class="skill-media">
+                        <video controls preload="auto" playsinline webkit-playsinline class="skill-video">
+                            <source src="videos/cao-fourcade.mp4" type="video/mp4">
+                            Votre navigateur ne supporte pas la lecture de vidéos.
+                        </video>
+                    </div>
+                    
+                    <div class="skill-description-sacha">
+                        <p>Au sein de Lacornue et lors de projets universitaires et personnels, j'ai approfondi ma maîtrise des logiciels de CAO : modélisation surfacique et volumique, assemblages et liaisons cinématiques, simulations dynamiques.</p>
+                    </div>
+                </div>
+
+                <!-- Calculs & FEM -->
+                <div class="skill-card-sacha" data-animate="fade-up" data-delay="100">
+                    <div class="skill-icon-sacha">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h3>Calculs & FEM</h3>
+                    <p class="skill-subtitle">Abaqus • CATIA GPS • RDM • Thermo-mécanique (basique)</p>
+                    
+                    <div class="skill-media">
+                        <video controls preload="auto" playsinline webkit-playsinline class="skill-video">
+                            <source src="videos/calculs-arboutement.mp4" type="video/mp4">
+                            Votre navigateur ne supporte pas la lecture de vidéos.
+                        </video>
+                    </div>
+                    
+                    <div class="skill-description-sacha">
+                        <p>J'ai eu l'occasion en entreprise de réaliser des modèles de calcul sur CATIA GPS pour des analyses statiques et dynamiques, incluant la modélisation fine des liaisons entre pièces. Cette expertise a été appliquée par la suite sur le projet GOUPIL 4000.</p>
+                    </div>
+                </div>
+
+                <!-- Mise en plan & Cotation -->
+                <div class="skill-card-sacha" data-animate="fade-up" data-delay="200">
+                    <div class="skill-icon-sacha">
+                        <i class="fas fa-drafting-compass"></i>
+                    </div>
+                    <h3>Mise en plan & Cotation fonctionnelle</h3>
+                    <p class="skill-subtitle">Tolérancement ISO • Chaînes de cotes • Tolérancement</p>
+                    
+                    <div class="skill-media skill-media-double">
+                        <img src="images/plan-technique.jpg" alt="Plan technique avec cotation">
+                        <img src="images/plan-eclate.jpg" alt="Plan éclaté avec nomenclature">
+                    </div>
+                    
+                    <div class="skill-description-sacha">
+                        <p>Formation IUT aux normes de cotation ISO récentes, permettant la réalisation de plans techniques rigoureux et conformes aux standards industriels.</p>
+                    </div>
+                </div>
+
+                <!-- Méthodes & FAO -->
+                <div class="skill-card-sacha" data-animate="fade-up" data-delay="300">
+                    <div class="skill-icon-sacha">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Méthodes & FAO</h3>
+                    <p class="skill-subtitle">Fabrication assistée • Gammes • Optimisation</p>
+                    
+                    <div class="skill-media skill-media-double">
+                        <video controls preload="auto" playsinline webkit-playsinline class="skill-video">
+                            <source src="videos/fao-simulation.mp4" type="video/mp4">
+                            Votre navigateur ne supporte pas la lecture de vidéos.
+                        </video>
+                        <video controls preload="auto" playsinline webkit-playsinline class="skill-video">
+                            <source src="videos/fao-usinage-reel.mp4" type="video/mp4">
+                            Votre navigateur ne supporte pas la lecture de vidéos.
+                        </video>
+                    </div>
+                    
+                    <div class="skill-description-sacha">
+                        <p>TP de FAO et de production à l'IUT, réutilisés sur les projets personnels. Cette approche permet de concevoir en connaissance des moyens de production, un atout majeur pour les bureaux d'études.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pièce Finie - EN GRAND en dessous -->
+            <div class="piece-finie-section" data-animate="fade-up" data-delay="400">
+                <div class="piece-finie-badge">Pièce finie</div>
+                <div class="piece-finie-container">
+                    <img src="images/piece-finie.jpg" alt="Pièce finie usinée - Résultat final">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section - Style Sacha -->
+    <section id="certifications" class="section certifications-sacha">
+        <div class="container">
+            <!-- Badge Qualifications -->
+            <div class="section-badge" data-animate="fade-down">Qualifications officielles</div>
+            
+            <div class="section-header" data-animate="fade-up">
+                <h2>Certifications</h2>
+            </div>
+
+            <div class="certifications-grid-sacha">
+                <!-- TOEIC -->
+                <div class="cert-card-sacha" data-animate="fade-up">
+                    <div class="cert-icon-sacha">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <h4>TOEIC</h4>
+                    <p class="cert-status-sacha status-progress">En cours - Passage prévu 2026</p>
+                    <p class="cert-description-sacha">Test d'anglais professionnel pour valider le niveau B2</p>
+                </div>
+
+                <!-- CATIA Associate -->
+                <div class="cert-card-sacha" data-animate="fade-up" data-delay="100">
+                    <div class="cert-icon-sacha">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <h4>CATIA Associate</h4>
+                    <p class="cert-status-sacha status-acquired">Acquis - 2025</p>
+                    <p class="cert-description-sacha">Mechanical Designer<br>Certification officielle Dassault Systèmes</p>
+                </div>
+
+                <!-- SIMULIA Associate -->
+                <div class="cert-card-sacha" data-animate="fade-up" data-delay="200">
+                    <div class="cert-icon-sacha">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <h4>SIMULIA Associate</h4>
+                    <p class="cert-status-sacha status-progress">En cours - Passage prévu 2026</p>
+                    <p class="cert-description-sacha">Structural Engineer<br>Certification calculs structure Dassault Systèmes</p>
+                </div>
+
+                <!-- Métrologie Trescal -->
+                <div class="cert-card-sacha" data-animate="fade-up" data-delay="300">
+                    <div class="cert-icon-sacha">
+                        <i class="fas fa-ruler-combined"></i>
+                    </div>
+                    <h4>Certification Métrologie</h4>
+                    <p class="cert-status-sacha status-acquired">Acquis - Trescal</p>
+                    <p class="cert-description-sacha">Métrologie et contrôle qualité<br>Formation certifiante Trescal</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formations Continues Section - Style Sacha -->
+    <section class="section formations-continues-sacha">
+        <div class="container">
+            <!-- Badge Développement -->
+            <div class="section-badge" data-animate="fade-down">Développement des compétences</div>
+            
+            <div class="section-header" data-animate="fade-up">
+                <h2>Formations Continues</h2>
+            </div>
+
+            <div class="formations-grid-sacha">
+                <!-- CATIA V5 -->
+                <div class="formation-card-sacha" data-animate="fade-up">
+                    <div class="formation-icon-sacha">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h4>CATIA V5</h4>
+                    <p class="formation-status-sacha">Acquis en entreprise - 2024-2026</p>
+                    <p class="formation-description-sacha">Maîtrise en conception et assemblages complexes</p>
+                </div>
+
+                <!-- Concours National Inter-IUT -->
+                <div class="formation-card-sacha" data-animate="fade-up" data-delay="100">
+                    <div class="formation-icon-sacha">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h4>Concours National Inter-IUT</h4>
+                    <p class="formation-status-sacha">Participation - 2025</p>
+                    <p class="formation-description-sacha">Robot Marcheur<br>Concours national robotique GMP</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Loisirs & Passions Section -->
+    <section id="loisirs" class="section loisirs-passions">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <h2>Loisirs & Passions</h2>
+                <p>Au-delà de la mécanique, mes passions qui me motivent au quotidien</p>
+            </div>
+
+            <div class="loisirs-grid">
+                <!-- Sport & Triathlon -->
+                <div class="loisir-card" data-animate="fade-up">
+                    <div class="loisir-icon">
+                        <i class="fas fa-running"></i>
+                    </div>
+                    <h4>Sport & Triathlon</h4>
+                    <p>Pratique régulière du <strong>triathlon</strong> (natation, vélo, course à pied) et de la <strong>musculation</strong>. Discipline, dépassement de soi et gestion de l'effort.</p>
+                </div>
+
+                <!-- Automobile -->
+                <div class="loisir-card" data-animate="fade-up" data-delay="100">
+                    <div class="loisir-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h4>Automobile</h4>
+                    <p>Passionné d'<strong>automobile</strong> et de mécanique automobile. Intérêt pour les technologies, les performances et l'innovation dans l'industrie automobile.</p>
+                </div>
+
+                <!-- VTT -->
+                <div class="loisir-card" data-animate="fade-up" data-delay="200">
+                    <div class="loisir-icon">
+                        <i class="fas fa-biking"></i>
+                    </div>
+                    <h4>VTT</h4>
+                    <p>Pratique du <strong>VTT</strong> en pleine nature. Goût pour l'aventure, la technique de pilotage et la découverte de nouveaux terrains.</p>
+                </div>
+
+                <!-- Jeux de Société -->
+                <div class="loisir-card" data-animate="fade-up" data-delay="300">
+                    <div class="loisir-icon">
+                        <i class="fas fa-chess"></i>
+                    </div>
+                    <h4>Jeux de Société</h4>
+                    <p>Amateur de <strong>jeux de société</strong> stratégiques. Réflexion, anticipation et esprit d'équipe dans un cadre convivial.</p>
+                </div>
+
+                <!-- Préparation GR20 -->
+                <div class="loisir-card loisir-card-highlight" data-animate="fade-up" data-delay="400">
+                    <div class="loisir-icon">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <h4>Préparation GR20</h4>
+                    <p class="loisir-date">Début 2027</p>
+                    <p>Préparation intensive pour le <strong>GR20</strong>, sentier de grande randonnée en Corse. Défi physique et mental exigeant dépassement de soi et endurance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <h2>Me Contacter</h2>
+                <p>Interessé par mon profil ? N'hésitez pas à me contacter !</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info" data-animate="fade-right">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:matheo.dizambourg@icloud.com">matheo.dizambourg@icloud.com</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Téléphone</h4>
+                            <a href="tel:+33652723179">06 52 72 31 79</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Localisation</h4>
+                            <p>Triel-sur-Seine, 78510</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-social">
+                        <a href="https://www.linkedin.com/in/math%C3%A9o-dizambourg-04424b2b0/" target="_blank" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/matheo-dizambourg" target="_blank" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="mailto:matheo.dizambourg@icloud.com" class="social-link" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contact-form" data-animate="fade-left">
+                    <div class="form-group">
+                        <label for="name">Nom complet</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Sujet</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <i class="fas fa-paper-plane"></i> Envoyer le message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Matheo Dizambourg. Tous droits réservés.</p>
+            <p>Concepteur Mécanique - Portfolio Professionnel</p>
+        </div>
+    </footer>
+
+    <!-- Notification Toast -->
+    <div id="notification" class="notification"></div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
